@@ -4,6 +4,8 @@ I build controllers that learn from data, test them until they fail, and publish
 
 **[See my portfolio, where you can drive the lead car and my neural controller follows it](https://blessedefe4real.github.io/)**
 
+[LinkedIn](https://www.linkedin.com/in/jegbefumwen-blessed-0a68401b4/) or email [blessedefe4real@gmail.com](mailto:blessedefe4real@gmail.com)
+
 ## Projects
 
 | Project | What it does | Result | Try it |
