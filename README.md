@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://blessedjegbefumwen.vercel.app/"><img src="assets/button-portfolio.svg" height="36" alt="Open my portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/jegbefumwen-blessed-0a68401b4/"><img src="assets/button-linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/blessed-jegbefumwen"><img src="assets/button-linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
   <a href="mailto:blessedefe4real@gmail.com"><img src="assets/button-email.svg" height="36" alt="Email blessedefe4real@gmail.com"></a>
 </p>
 
