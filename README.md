@@ -68,7 +68,7 @@ All results are from simulation or recorded data, not hardware. Each repository 
 
 ## Recognition and research
 
-- **Credited by name in release notes:** acados [v0.6.1](https://github.com/acados/acados/releases/tag/v0.6.1) and [v0.6.2](https://github.com/acados/acados/releases/tag/v0.6.2), and HighwayEnv [v1.12.2](https://github.com/Farama-Foundation/HighwayEnv/releases/tag/v1.12.2)
+- **Credited in release notes as @blessedefe4real:** acados [v0.6.1](https://github.com/acados/acados/releases/tag/v0.6.1) and [v0.6.2](https://github.com/acados/acados/releases/tag/v0.6.2), and HighwayEnv [v1.12.2](https://github.com/Farama-Foundation/HighwayEnv/releases/tag/v1.12.2)
 - **Citable software on Zenodo:** NeuroCruise [10.5281/zenodo.25395084](https://doi.org/10.5281/zenodo.25395084) and SynapseArm [10.5281/zenodo.25395092](https://doi.org/10.5281/zenodo.25395092)
 - **Draft paper, not yet peer reviewed:** [What Does a Classic Mobile-Robot Mission Need?](https://github.com/blessedefe4real/wayfinder/blob/main/paper/main.pdf)
 - **MSc Advanced Control Systems,** University of Salford, with a 2025 dissertation on adaptive cruise control
